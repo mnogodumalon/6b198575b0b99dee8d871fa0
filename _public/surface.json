@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "helfer-anmeldung",
+      "component": "HelferAnmeldungView",
+      "title": "Helfer-Anmeldung zum Sommerfest",
+      "endpoints": [
+        {
+          "entity": "schichten",
+          "op": "list",
+          "fields": [
+            "schichtart",
+            "beginn",
+            "ende",
+            "benoetigte_helfer",
+            "parkplaetze"
+          ],
+          "scope": "r.v_ende > now()",
+          "scope_description": "Ende nach jetzt"
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "list",
+          "fields": [
+            "schicht",
+            "status",
+            "parkplatz_benoetigt",
+            "email"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "create",
+          "fields": [
+            "schicht",
+            "fruehere_anmeldung",
+            "vorname",
+            "nachname",
+            "handy",
+            "email",
+            "parkplatz_benoetigt",
+            "anmeldekennung"
+          ],
+          "typed": [
+            "vorname",
+            "nachname",
+            "handy",
+            "email",
+            "parkplatz_benoetigt"
+          ]
+        }
+      ]
+    }
+  ]
+}
