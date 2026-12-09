@@ -1,0 +1,29 @@
+{
+  "pages": {
+    "en": {
+      " · Parkplätze frei: {0}/{1}": " · Parking available: {0}/{1}",
+      " · {0} Warteliste": " · {0} waitlisted",
+      "Alle Schichten sind besetzt.": "All shifts are filled.",
+      "Alle besetzt — nächste Schicht: {0}": "All filled — next shift: {0}",
+      "Alle kommenden Schichten sind besetzt — als Nächstes: {0}.": "All upcoming shifts are filled — next up: {0}.",
+      "Anmelden": "Sign up",
+      "Anmeldungen nach Status": "Sign-ups by status",
+      "Auf der Warteliste": "On the waitlist",
+      "Fest dabei": "Confirmed",
+      "Für Schicht anmelden": "Sign up for shift",
+      "Helfer besetzt": "Helpers filled",
+      "Keine kommenden Schichten offen.": "No upcoming shifts open.",
+      "Lege die erste Schicht an, dann können sich Helferinnen und Helfer eintragen.": "Create the first shift so helpers can sign up.",
+      "Neueste Anmeldungen": "Latest sign-ups",
+      "Noch Plätze frei bei {0} — {1} auf der Warteliste.": "Spots still available for {0} — {1} on the waitlist.",
+      "Noch keine Anmeldungen — teile den Link zur Anmeldeseite.": "No sign-ups yet — share the link to the sign-up page.",
+      "Parkplätze frei": "Parking spots available",
+      "Schicht anlegen": "Create shift",
+      "Schichten mit freien Plätzen": "Shifts with open spots",
+      "{0} Helfer gesucht": "{0} helpers needed",
+      "{0}/{1} Helfer · Parkplätze {2}/{3}": "{0}/{1} helpers · Parking {2}/{3}",
+      "{0}/{1} Helfer · {2} Warteliste · Parkplätze {3}/{4}": "{0}/{1} helpers · {2} waitlisted · Parking {3}/{4}"
+    }
+  },
+  "v": 1
+}

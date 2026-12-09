@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "Schichten": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "beginn",
+        "benoetigte_helfer"
+      ],
+      "computed_keys": [
+        "_schicht_dauer_stunden"
+      ],
+      "reason": "Beginn and ende form a date pair, so a virtual duration in hours is computed; no price is reachable, so no total."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formel, da es kein Datumspaar und keine Preis- oder Mengenfelder zur Berechnung gibt; die Schicht liefert nur Helfer- und Parkplatzzahlen ohne passende Verknüpfung."
+    }
+  }
+}
